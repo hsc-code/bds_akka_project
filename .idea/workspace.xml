@@ -1,0 +1,205 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="9a99014c-aacb-4bba-9ff7-4c7e2b1f7dec" name="Changes" comment="">
+      <change afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ddm-akka/.gitignore" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ddm-akka/LICENSE" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ddm-akka/README.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ddm-akka/pom.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ddm-akka/solution.zip" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ddm-akka/src/main/java/de/ddm/Main.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ddm-akka/src/main/java/de/ddm/actors/Guardian.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ddm-akka/src/main/java/de/ddm/actors/Master.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ddm-akka/src/main/java/de/ddm/actors/Worker.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ddm-akka/src/main/java/de/ddm/actors/patterns/LargeMessageProxy.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ddm-akka/src/main/java/de/ddm/actors/patterns/Reaper.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ddm-akka/src/main/java/de/ddm/actors/profiling/DependencyMiner.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ddm-akka/src/main/java/de/ddm/actors/profiling/DependencyWorker.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ddm-akka/src/main/java/de/ddm/actors/profiling/InputReader.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ddm-akka/src/main/java/de/ddm/actors/profiling/ResultCollector.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ddm-akka/src/main/java/de/ddm/configuration/Command.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ddm-akka/src/main/java/de/ddm/configuration/CommandMaster.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ddm-akka/src/main/java/de/ddm/configuration/CommandWorker.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ddm-akka/src/main/java/de/ddm/configuration/InputConfiguration.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ddm-akka/src/main/java/de/ddm/configuration/OutputConfiguration.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ddm-akka/src/main/java/de/ddm/configuration/SystemConfiguration.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ddm-akka/src/main/java/de/ddm/serialization/AkkaSerializable.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ddm-akka/src/main/java/de/ddm/singletons/InputConfigurationSingleton.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ddm-akka/src/main/java/de/ddm/singletons/OutputConfigurationSingleton.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ddm-akka/src/main/java/de/ddm/singletons/ReaperSingleton.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ddm-akka/src/main/java/de/ddm/singletons/SystemConfigurationSingleton.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ddm-akka/src/main/java/de/ddm/structures/InclusionDependency.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ddm-akka/src/main/java/de/ddm/utils/MemoryUtils.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ddm-akka/src/main/resources/application.conf" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ddm-akka/src/main/resources/logback.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ddm-akka/src/test/java/de/ddm/LargeMessageProxyTest.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ddm-spark/.gitignore" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ddm-spark/LICENSE" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ddm-spark/Readme.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ddm-spark/build.sbt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ddm-spark/data/employees.csv" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ddm-spark/data/sample_libsvm_data.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ddm-spark/data/students.csv" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ddm-spark/data/students2.csv" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ddm-spark/data/toyExample.csv" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ddm-spark/project/build.properties" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ddm-spark/project/plugins.sbt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ddm-spark/src/main/scala/de/ddm/DDMSpark.scala" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ddm-spark/src/main/scala/de/ddm/LongestCommonSubstring.scala" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ddm-spark/src/main/scala/de/ddm/Sindy.scala" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ddm-spark/src/main/scala/de/ddm/Tutorial.scala" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.gitignore" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/.gitignore" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/codeStyles/codeStyleConfig.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/misc.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/modules.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/BDS_Project.iml" beforeDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="ProjectCodeStyleSettingsMigration">
+    <option name="version" value="2" />
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 6
+}</component>
+  <component name="ProjectId" id="34msF82b8AlyeXhgJVxUC5RwWb7" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252": "true",
+    "com.intellij.ml.llm.matterhorn.ej.ui.settings.DefaultAutoModeForALLUsers.v1": "true",
+    "com.intellij.ml.llm.matterhorn.ej.ui.settings.DefaultModelSelectionForGA.v1": "true",
+    "git-widget-placeholder": "main",
+    "junie.onboarding.icon.badge.shown": "true",
+    "kotlin-language-version-configured": "true",
+    "last_opened_file_path": "C:/Users/AmolChitale/Documents/BDS_Project",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "npm",
+    "to.speed.mode.migration.done": "true",
+    "vue.rearranger.settings.migration": "true"
+  }
+}]]></component>
+  <component name="RunManager">
+    <configuration default="true" type="KotlinStandaloneScriptRunConfigurationType">
+      <module name="BDS_Project" />
+      <option name="filePath" />
+      <method v="2" />
+    </configuration>
+    <configuration default="true" type="Python.FlaskServer">
+      <module name="BDS_Project" />
+      <option name="ENV_FILES" value="" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <option name="SDK_HOME" value="" />
+      <option name="WORKING_DIRECTORY" value="" />
+      <option name="IS_MODULE_SDK" value="false" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <EXTENSION ID="PythonCoverageRunConfigurationExtension" runner="coverage.py" />
+      <option name="launchJavascriptDebuger" value="false" />
+      <method v="2" />
+    </configuration>
+    <configuration default="true" type="Tox" factoryName="Tox">
+      <module name="BDS_Project" />
+      <option name="ENV_FILES" value="" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <option name="SDK_HOME" value="" />
+      <option name="WORKING_DIRECTORY" value="" />
+      <option name="IS_MODULE_SDK" value="false" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <EXTENSION ID="PythonCoverageRunConfigurationExtension" runner="coverage.py" />
+      <method v="2" />
+    </configuration>
+    <configuration default="true" type="tests" factoryName="Autodetect">
+      <module name="BDS_Project" />
+      <option name="ENV_FILES" value="" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <option name="SDK_HOME" value="" />
+      <option name="WORKING_DIRECTORY" value="" />
+      <option name="IS_MODULE_SDK" value="false" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <EXTENSION ID="PythonCoverageRunConfigurationExtension" runner="coverage.py" />
+      <option name="_new_additionalArguments" value="&quot;&quot;" />
+      <option name="_new_target" value="&quot;&quot;" />
+      <option name="_new_targetType" value="&quot;PATH&quot;" />
+      <method v="2" />
+    </configuration>
+    <configuration default="true" type="tests" factoryName="Doctests">
+      <module name="BDS_Project" />
+      <option name="ENV_FILES" value="" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <option name="SDK_HOME" value="" />
+      <option name="WORKING_DIRECTORY" value="" />
+      <option name="IS_MODULE_SDK" value="false" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <EXTENSION ID="PythonCoverageRunConfigurationExtension" runner="coverage.py" />
+      <option name="SCRIPT_NAME" value="" />
+      <option name="CLASS_NAME" value="" />
+      <option name="METHOD_NAME" value="" />
+      <option name="FOLDER_NAME" value="" />
+      <option name="TEST_TYPE" value="TEST_SCRIPT" />
+      <option name="PATTERN" value="" />
+      <option name="USE_PATTERN" value="false" />
+      <method v="2" />
+    </configuration>
+  </component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-jdk-9823dce3aa75-bf35d07a577b-intellij.indexing.shared.core-IU-252.27397.103" />
+        <option value="bundled-js-predefined-d6986cc7102b-3aa1da707db6-JavaScript-IU-252.27397.103" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="9a99014c-aacb-4bba-9ff7-4c7e2b1f7dec" name="Changes" comment="" />
+      <created>1761829977595</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1761829977595</updated>
+      <workItem from="1761829982492" duration="576000" />
+      <workItem from="1761830581649" duration="301000" />
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+  <component name="Vcs.Log.Tabs.Properties">
+    <option name="TAB_STATES">
+      <map>
+        <entry key="MAIN">
+          <value>
+            <State />
+          </value>
+        </entry>
+      </map>
+    </option>
+  </component>
+</project>
